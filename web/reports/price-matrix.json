@@ -1,14 +1,14 @@
 {
   "schema": "gwbench-report/1",
   "kind": "pricematrix",
-  "generatedAt": "2026-12-01T12:33:55.610Z",
+  "generatedAt": "2026-12-01T18:29:55.832Z",
   "tool": {
     "name": "gwbench",
     "version": "0.2.0"
   },
   "model": null,
   "region": "Public pricing API",
-  "fetchedAt": "2026-12-01T12:33:55.470Z",
+  "fetchedAt": "2026-12-01T18:29:55.726Z",
   "sources": {
     "official": "litellm",
     "synthorai": "https://synthorai.io/api/pricing",
@@ -106,13 +106,7 @@
           ],
           "idx": 1
         },
-        "openrouter": {
-          "price": [
-            0.3,
-            2.5
-          ],
-          "idx": 1
-        },
+        "openrouter": null,
         "modelsdev": {
           "price": [
             0.3,

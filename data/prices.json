@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T12:33:55.470Z",
+  "fetchedAt": "2026-12-01T18:29:55.726Z",
   "unit": "USD per 1M tokens [input, output]",
   "sources": {
     "official": "litellm",
@@ -61,10 +61,7 @@
           0.3,
           2.5
         ],
-        "openrouter": [
-          0.3,
-          2.5
-        ],
+        "openrouter": null,
         "modelsdev": [
           0.3,
           2.5
