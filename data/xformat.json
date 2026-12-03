@@ -3,11 +3,11 @@
   "results": [
     {
       "name": "litellm",
-      "version": "1.106.6",
-      "measuredAt": "2026-11-03T11:21:57.297Z",
+      "version": "1.112.1",
+      "measuredAt": "2026-12-03T03:54:11.474Z",
       "env": {
         "runner": "github-actions",
-        "node": "v22.23.4",
+        "node": "v22.23.5",
         "platform": "linux"
       },
       "inconclusive": true,
@@ -41,10 +41,10 @@
     {
       "name": "bifrost",
       "version": "docker-latest",
-      "measuredAt": "2026-11-03T11:21:57.427Z",
+      "measuredAt": "2026-12-03T03:54:11.562Z",
       "env": {
         "runner": "github-actions",
-        "node": "v22.23.4",
+        "node": "v22.23.5",
         "platform": "linux"
       },
       "inconclusive": true,
@@ -78,10 +78,10 @@
     {
       "name": "portkey-oss",
       "version": "1.15.2",
-      "measuredAt": "2026-11-03T11:21:57.832Z",
+      "measuredAt": "2026-12-03T03:54:11.927Z",
       "env": {
         "runner": "github-actions",
-        "node": "v22.23.4",
+        "node": "v22.23.5",
         "platform": "linux"
       },
       "inconclusive": true,
