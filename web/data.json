@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:28:19.882Z",
+  "generatedAt": "2026-12-04T01:05:20.613Z",
   "demo": false,
   "windowDays": 30,
   "regions": [
@@ -46,21 +46,17 @@
       "region": "gh-us",
       "byRegion": {
         "gh-us": {
-          "uptimePct": 97.71,
+          "uptimePct": 97.59,
           "uptime7dPct": null,
-          "probes": 480,
+          "probes": 456,
           "ttftP50": 726,
           "connMs": 349
         }
       },
-      "probes": 480,
-      "uptimePct": 97.71,
+      "probes": 456,
+      "uptimePct": 97.59,
       "uptime7dPct": null,
       "daysArr": [
-        {
-          "date": "2026-11-04",
-          "status": "g"
-        },
         {
           "date": "2026-11-05",
           "status": "g"
@@ -176,6 +172,10 @@
         {
           "date": "2026-12-03",
           "status": "n"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "n"
         }
       ],
       "errors": {
@@ -190,10 +190,6 @@
         "ttftP95": null,
         "tps": 364,
         "trend": [
-          {
-            "date": "2026-11-04",
-            "ttftP50": 1092
-          },
           {
             "date": "2026-11-05",
             "ttftP50": 1017
@@ -327,9 +323,9 @@
         },
         {
           "hour": 6,
-          "ttftP50": 973,
-          "okRate": 97.7,
-          "n": 132
+          "ttftP50": 963,
+          "okRate": 97.5,
+          "n": 120
         },
         {
           "hour": 7,
@@ -351,9 +347,9 @@
         },
         {
           "hour": 19,
-          "ttftP50": 837,
-          "okRate": 97.9,
-          "n": 96
+          "ttftP50": 800,
+          "okRate": 97.6,
+          "n": 84
         },
         {
           "hour": 20,
@@ -429,10 +425,6 @@
       "uptime7dPct": null,
       "daysArr": [
         {
-          "date": "2026-11-04",
-          "status": "n"
-        },
-        {
           "date": "2026-11-05",
           "status": "n"
         },
@@ -546,6 +538,10 @@
         },
         {
           "date": "2026-12-03",
+          "status": "n"
+        },
+        {
+          "date": "2026-12-04",
           "status": "n"
         }
       ],
@@ -615,10 +611,6 @@
       "uptime7dPct": null,
       "daysArr": [
         {
-          "date": "2026-11-04",
-          "status": "n"
-        },
-        {
           "date": "2026-11-05",
           "status": "n"
         },
@@ -732,6 +724,10 @@
         },
         {
           "date": "2026-12-03",
+          "status": "n"
+        },
+        {
+          "date": "2026-12-04",
           "status": "n"
         }
       ],
@@ -800,10 +796,6 @@
       "uptime7dPct": null,
       "daysArr": [
         {
-          "date": "2026-11-04",
-          "status": "n"
-        },
-        {
           "date": "2026-11-05",
           "status": "n"
         },
@@ -917,6 +909,10 @@
         },
         {
           "date": "2026-12-03",
+          "status": "n"
+        },
+        {
+          "date": "2026-12-04",
           "status": "n"
         }
       ],
@@ -985,10 +981,6 @@
       "uptime7dPct": null,
       "daysArr": [
         {
-          "date": "2026-11-04",
-          "status": "n"
-        },
-        {
           "date": "2026-11-05",
           "status": "n"
         },
@@ -1102,6 +1094,10 @@
         },
         {
           "date": "2026-12-03",
+          "status": "n"
+        },
+        {
+          "date": "2026-12-04",
           "status": "n"
         }
       ],
@@ -1170,10 +1166,6 @@
       "uptime7dPct": null,
       "daysArr": [
         {
-          "date": "2026-11-04",
-          "status": "n"
-        },
-        {
           "date": "2026-11-05",
           "status": "n"
         },
@@ -1287,6 +1279,10 @@
         },
         {
           "date": "2026-12-03",
+          "status": "n"
+        },
+        {
+          "date": "2026-12-04",
           "status": "n"
         }
       ],
@@ -1355,10 +1351,6 @@
       "uptime7dPct": null,
       "daysArr": [
         {
-          "date": "2026-11-04",
-          "status": "n"
-        },
-        {
           "date": "2026-11-05",
           "status": "n"
         },
@@ -1472,6 +1464,10 @@
         },
         {
           "date": "2026-12-03",
+          "status": "n"
+        },
+        {
+          "date": "2026-12-04",
           "status": "n"
         }
       ],
@@ -1540,10 +1536,6 @@
       "uptime7dPct": null,
       "daysArr": [
         {
-          "date": "2026-11-04",
-          "status": "n"
-        },
-        {
           "date": "2026-11-05",
           "status": "n"
         },
@@ -1657,6 +1649,10 @@
         },
         {
           "date": "2026-12-03",
+          "status": "n"
+        },
+        {
+          "date": "2026-12-04",
           "status": "n"
         }
       ],
@@ -1725,10 +1721,6 @@
       "uptime7dPct": null,
       "daysArr": [
         {
-          "date": "2026-11-04",
-          "status": "n"
-        },
-        {
           "date": "2026-11-05",
           "status": "n"
         },
@@ -1842,6 +1834,10 @@
         },
         {
           "date": "2026-12-03",
+          "status": "n"
+        },
+        {
+          "date": "2026-12-04",
           "status": "n"
         }
       ],
@@ -1910,10 +1906,6 @@
       "uptime7dPct": null,
       "daysArr": [
         {
-          "date": "2026-11-04",
-          "status": "n"
-        },
-        {
           "date": "2026-11-05",
           "status": "n"
         },
@@ -2027,6 +2019,10 @@
         },
         {
           "date": "2026-12-03",
+          "status": "n"
+        },
+        {
+          "date": "2026-12-04",
           "status": "n"
         }
       ],
@@ -2095,10 +2091,6 @@
       "uptime7dPct": null,
       "daysArr": [
         {
-          "date": "2026-11-04",
-          "status": "n"
-        },
-        {
           "date": "2026-11-05",
           "status": "n"
         },
@@ -2213,6 +2205,10 @@
         {
           "date": "2026-12-03",
           "status": "n"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "n"
         }
       ],
       "errors": {
@@ -2242,7 +2238,7 @@
     }
   ],
   "prices": {
-    "fetchedAt": "2026-12-03T18:28:19.765Z",
+    "fetchedAt": "2026-12-04T01:05:20.452Z",
     "unit": "USD per 1M tokens [input, output]",
     "sources": {
       "official": "litellm",
