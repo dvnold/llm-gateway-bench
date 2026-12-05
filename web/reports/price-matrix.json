@@ -1,14 +1,14 @@
 {
   "schema": "gwbench-report/1",
   "kind": "pricematrix",
-  "generatedAt": "2026-12-05T00:37:47.577Z",
+  "generatedAt": "2026-12-05T06:26:26.368Z",
   "tool": {
     "name": "gwbench",
     "version": "0.2.0"
   },
   "model": null,
   "region": "Public pricing API",
-  "fetchedAt": "2026-12-05T00:37:47.388Z",
+  "fetchedAt": "2026-12-05T06:26:26.179Z",
   "sources": {
     "official": "litellm",
     "synthorai": "https://synthorai.io/api/pricing",
